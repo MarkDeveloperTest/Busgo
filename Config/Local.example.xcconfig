@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig and set the city/Kentkart API token locally.
+//
+// The app reads this value through the generated Info.plist key:
+// LutskBusAPIToken = $(LUTSK_BUS_API_TOKEN)
+
+LUTSK_BUS_API_TOKEN =
